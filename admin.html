@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="stylo.css">
+</head>
+<body>
+  <h1>👩‍💼 Admin Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+
+  <div class="section">
+    <h2>Add Course</h2>
+    <input type="text" id="courseName" placeholder="Course Name">
+    <input type="text" id="courseCode" placeholder="Course Code">
+    <button onclick="addCourse()">Add Course</button>
+  </div>
+
+  <div class="section">
+    <h2>Available Courses</h2>
+    <div id="courseList"></div>
+  </div>
+
+  <div class="section">
+    <h2>Classify Students</h2>
+    <div id="studentList"></div>
+  </div>
+<footer>
+  © <span>Fervio-Tech</span> | All rights reserved
+</footer>
+  <script src="script.js"></script>
+  <script>
+    loadAdminDashboard();
+  </script>
+</body>
+</html>

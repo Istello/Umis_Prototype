@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎓 Student Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+
+  <div class="section">
+    <h2>Welcome, <span id="stuNameDisplay"></span></h2>
+    <p>Year: <span id="stuYear"></span> | Class: <span id="stuClass"></span></p>
+  </div>
+
+  <div class="section">
+    <h2>Available Courses</h2>
+    <div id="availableCourses"></div>
+  </div>
+
+  <div class="section">
+    <h2>Your Registered Courses</h2>
+    <div id="registeredCourses"></div>
+  </div>
+<footer>
+  © <span>Fervio-Tech</span> | All rights reserved
+</footer>
+  <script src="script.js"></script>
+  <script>
+    loadStudentDashboard();
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UMIS Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎓 University Management Information System</h1>
+
+  <div class="container">
+
+    <!-- STUDENT SIGN UP -->
+    <div class="form" id="studentSignup">
+      <h2>Student Registration</h2>
+      <input type="text" id="stuName" placeholder="Full Name" />
+      <input type="text" id="stuUsername" placeholder="Username" />
+      <input type="password" id="stuPassword" placeholder="Password" />
+      <button onclick="registerStudent()">Register</button>
+      <p>Already registered? <a href="#" onclick="showStudentLogin()">Login</a></p>
+      <!--p>Admin? <a href="#" onclick="showAdminLogin()">Login/Register</a></p-->
+    </div>
+
+    <!-- STUDENT LOGIN -->
+    <div class="form hidden" id="studentLogin">
+      <h2>Student Login</h2>
+      <input type="text" id="loginStuUser" placeholder="Username" />
+      <input type="password" id="loginStuPass" placeholder="Password" />
+      <button onclick="loginStudent()">Login</button>
+      <p><a href="#" onclick="showStudentSignup()">Back to Register</a></p>
+    </div>
+
+
+
+  <footer>
+  © <span>Fervio-Tech</span> | All rights reserved
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
